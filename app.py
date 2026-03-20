@@ -4,3 +4,8 @@ from models import Business, BusinessDirectory
 app = Flask(__name__)
 
 directory = BusinessDirectory()
+@app.route("/")
+def home():
+    businesses = directory.get_all_businesses()
+    recent = directory.get_recent_businesses()
+    return render_template("index.html", businesses=businesses, recent=recent)
