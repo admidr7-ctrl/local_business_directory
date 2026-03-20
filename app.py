@@ -9,3 +9,9 @@ def home():
     businesses = directory.get_all_businesses()
     recent = directory.get_recent_businesses()
     return render_template("index.html", businesses=businesses, recent=recent)
+@app.route("/add", methods=["GET", "POST"])
+def add_business():
+    if request.method == "POST":
+        name = request.form["name"]
+        category = request.form["category"]
+        location = request.form["location"]
