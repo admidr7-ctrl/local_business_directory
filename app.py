@@ -15,3 +15,9 @@ def add_business():
         name = request.form["name"]
         category = request.form["category"]
         location = request.form["location"]
+        new_business = Business(name, category, location)
+        directory.add_business(new_business)
+
+        return redirect("/")
+
+    return render_template("add.html")
