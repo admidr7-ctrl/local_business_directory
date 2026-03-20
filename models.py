@@ -9,3 +9,7 @@ class Business:
 
     def display_info(self):
         return f"{self.name} - {self.category} ({self.location})"
+    class BusinessDirectory:
+    def __init__(self):
+        self.businesses = []
+        self.recent_queue = deque()  # FIFO Queue
