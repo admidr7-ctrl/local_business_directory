@@ -9,11 +9,12 @@ class Business:
 
     def display_info(self):
         return f"{self.name} - {self.category} ({self.location})"
-    class BusinessDirectory:
+    
+class BusinessDirectory:
     def __init__(self):
         self.businesses = []
         self.recent_queue = deque()  # FIFO Queue
-def add_business(self, business):
+    def add_business(self, business):
         self.businesses.append(business)
 
         # Add to queue (recently added)
