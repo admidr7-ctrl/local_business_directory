@@ -19,5 +19,6 @@ def add_business():
         directory.add_business(new_business)
 
         return redirect("/")
-
-    return render_template("add.html")
+   return render_template("add.html")
+if __name__ == "__main__":
+    app.run(debug=True)
