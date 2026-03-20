@@ -13,3 +13,18 @@ class Business:
     def __init__(self):
         self.businesses = []
         self.recent_queue = deque()  # FIFO Queue
+def add_business(self, business):
+        self.businesses.append(business)
+
+        # Add to queue (recently added)
+        self.recent_queue.append(business)
+
+        # Limit queue to last 5
+        if len(self.recent_queue) > 5:
+            self.recent_queue.popleft()
+
+    def get_all_businesses(self):
+        return self.businesses
+
+    def get_recent_businesses(self):
+        return list(self.recent_queue)
