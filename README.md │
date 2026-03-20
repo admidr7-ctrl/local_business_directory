@@ -1,0 +1,30 @@
+# Local Business Directory App
+
+## 📌 What this app does
+This is a Flask web application that allows users to:
+- View local businesses
+- Add new businesses
+- See recently added businesses
+
+## 🧠 Concepts Used
+- Object-Oriented Programming (Business class)
+- Queue (FIFO for recently added businesses)
+- datetime module (timestamp)
+- Flask web framework
+
+## ▶️ How to Run the App
+
+### Step 1: Install Flask
+pip install Flask
+
+### Step 2: Run the app
+python app.py
+
+### Step 3: Open browser
+Go to:
+http://127.0.0.1:5000
+
+## 📂 Project Structure
+- app.py → Flask app
+- models.py → OOP logic
+- templates → HTML files
