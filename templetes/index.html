@@ -17,3 +17,11 @@
             </li>
         {% endfor %}
     </ul>
+<h2>Recently Added</h2>
+    <ul>
+        {% for business in recent %}
+            <li>{{ business.name }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
